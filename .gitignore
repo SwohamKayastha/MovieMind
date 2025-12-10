@@ -1,0 +1,14 @@
+logic/__pycache__/
+embeddings/__pycache__/
+database/__pycache__/
+data/credits.csv
+data/keywords.csv
+data/links.csv
+data/links_small.csv
+data/movies_metadata.csv
+data/ratings_small.csv
+data/ratings.csv
+data/title.akas.tsv
+data/title.basics.tsv
+data/title.ratings.tsv
+chroma_db
